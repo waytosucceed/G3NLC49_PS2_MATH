@@ -1,0 +1,178 @@
+{
+  "heading": "Conversion of time",
+  "topics": [
+    {
+      "heading": "Conversion of time",
+      "questions": [
+  {
+    "questionNo": 1,
+    "question": "Sophia saw the schedule showed 14:20 hours. What time is it in the 12-hour format?",
+    "options": [
+      { "text": "12:20 P.M." },
+      { "text": "1:20 P.M." },
+      { "text": "2:20 P.M." },
+      { "text": "2:20 A.M." }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 2,
+    "question": "A flight was scheduled to depart at 5:15 P.M. Sophia needed to convert it to 24-hour time.",
+    "options": [
+      { "text": "15:15 hours" },
+      { "text": "16:15 hours" },
+      { "text": "17:15 hours" },
+      { "text": "18:15 hours" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 3,
+    "question": "Sophia looked at the clock to check a flight arriving at 20:10 hours. What is the time in the 12-hour format?",
+    "options": [
+      { "text": "7:10 P.M." },
+      { "text": "8:10 P.M." },
+      { "text": "8:10 A.M." },
+      { "text": "9:10 P.M." }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 4,
+    "question": "A passenger asked Sophia about a flight at 1:05 A.M. What is this time in 24-hour format?",
+    "options": [
+      { "text": "01:05 hours" },
+      { "text": "00:05 hours" },
+      { "text": "13:05 hours" },
+      { "text": "11:05 hours" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 5,
+    "question": "Sophia saw 21:40 hours listed for a flight's arrival. What time is it in 12-hour format?",
+    "options": [
+      { "text": "10:40 P.M." },
+      { "text": "9:40 P.M." },
+      { "text": "11:40 A.M." },
+      { "text": "9:40 A.M." }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 6,
+    "question": "A flight was listed at 10:25 A.M. Sophia wanted to convert it to 24-hour time.",
+    "options": [
+      { "text": "20:25 hours" },
+      { "text": "09:25 hours" },
+      { "text": "10:25 hours" },
+      { "text": "22:25 hours" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 7,
+    "question": "A passenger asked about the time for a flight arriving at 06:40 hours. What is this time in the 12-hour format?",
+    "options": [
+      { "text": "7:40 A.M." },
+      { "text": "6:40 A.M." },
+      { "text": "6:40 P.M." },
+      { "text": "5:40 A.M." }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 8,
+    "question": "Sophia looked at the schedule and saw 10:50 P.M. listed for a flight. What is this time in 24-hour format?",
+    "options": [
+      { "text": "20:50 hours" },
+      { "text": "23:50 hours" },
+      { "text": "11:50 hours" },
+      { "text": "22:50 hours" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 9,
+    "question": "A passenger asked Sophia about the time of a flight at 15:00 hours. What is this in a 12-hour format?",
+    "options": [
+      { "text": "3:00 P.M." },
+      { "text": "2:00 A.M." },
+      { "text": "3:00 A.M." },
+      { "text": "2:00 P.M." }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 10,
+    "question": "Sophia needed to convert 1:30 P.M. into 24-hour time. What is it in 24-hour format?",
+    "options": [
+      { "text": "12:30 hours" },
+      { "text": "13:30 hours" },
+      { "text": "14:30 hours" },
+      { "text": "11:30 hours" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 11,
+    "question": "Sophia saw 19:25 hours listed for a flight's arrival. What time is this in a 12-hour format?",
+    "options": [
+      { "text": "8:25 P.M." },
+      { "text": "7:25 P.M." },
+      { "text": "6:25 P.M." },
+      { "text": "9:25 P.M." }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 12,
+    "question": "A flight's departure was listed at 6:50 A.M. Sophia needed to convert it to 24-hour time. What time is this in 24-hour format?",
+    "options": [
+      { "text": "16:50 hours" },
+      { "text": "18:50 hours" },
+      { "text": "07:50 hours" },
+      { "text": "06:50 hours" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 13,
+    "question": "Sophia checked a flight schedule with 00:30 hours listed. What is this time in a 12-hour format?",
+    "options": [
+      { "text": "12:30 A.M." },
+      { "text": "12:30 P.M." },
+      { "text": "1:30 A.M." },
+      { "text": "11:30 P.M." }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 14,
+    "question": "A flight was listed at 17:55 hours. Sophia wanted to convert it to 12-hour time. What is it in the 12-hour format?",
+    "options": [
+      { "text": "4:55 A.M." },
+      { "text": "6:55 P.M." },
+      { "text": "5:55 P.M." },
+      { "text": "7:55 P.M." }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 15,
+    "question": "A passenger asked Sophia for the time of a flight listed at 12:40 P.M. What is this in 24-hour time?",
+    "options": [
+      { "text": "23:40 hours" },
+      { "text": "00:40 hours" },
+      { "text": "13:40 hours" },
+      { "text": "12:40 hours" }
+    ],
+    "answer": 3
+  }
+]
+
+
+
+    }
+  ]
+}
